@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "waterfall-agent-pipelines"
+version = "0.1.0"
+description = "Waterfall enrichment data pipelines for autonomous agents."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Waterfall" }]
+
+[project.optional-dependencies]
+api = ["fastapi>=0.110", "uvicorn>=0.27"]
+dev = ["pytest>=8"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
